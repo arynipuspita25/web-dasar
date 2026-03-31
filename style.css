@@ -1,0 +1,65 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background-color: #f5f5f5;
+}
+
+/* Navbar */
+.navbar {
+    background-color: orange;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: black;
+}
+
+/* Judul */
+h1, p, h3 {
+    text-align: center;
+}
+
+/* Container kucing */
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* Card */
+.card {
+    background: white;
+    margin: 10px;
+    padding: 10px;
+    width: 150px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+/* Gambar */
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Tombol */
+.btn {
+    text-align: center;
+    margin: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    background: orange;
+    border: none;
+    border-radius: 8px;
+}
